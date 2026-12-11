@@ -1,0 +1,14 @@
+# Raw and intermediate data
+*.zip
+*.csv
+data/
+Extracted_Sensors/
+Separated_Modalities/
+Cleaned_Modalities/
+Windowed_Features/
+QC_Plots/
+
+# Python and notebook clutter
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
